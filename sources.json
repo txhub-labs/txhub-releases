@@ -1,11 +1,11 @@
 {
-  "version": "0.2.18",
+  "version": "0.2.19",
   "x86_64-linux": {
-    "url": "https://github.com/txhub-labs/txhub-releases/releases/download/v0.2.18/txhub-linux-amd64.tar.gz",
-    "hash": "sha256-qemjg+1U5X+/8Q4ysTuRl9n+rYKAVW/W1dEyCljRW4E="
+    "url": "https://github.com/txhub-labs/txhub-releases/releases/download/v0.2.19/txhub-linux-amd64.tar.gz",
+    "hash": "sha256-QQ524tdgysGCNQXOcdRm9xUYzviLaZGsFc6CAQMEzF8="
   },
   "aarch64-linux": {
-    "url": "https://github.com/txhub-labs/txhub-releases/releases/download/v0.2.18/txhub-linux-arm64.tar.gz",
-    "hash": "sha256-5eAvg1tA5m0Psbr3oXtro4z0IXSkQH6JOeWd9At4H04="
+    "url": "https://github.com/txhub-labs/txhub-releases/releases/download/v0.2.19/txhub-linux-arm64.tar.gz",
+    "hash": "sha256-b8oGRk1leT4ZPMhCJ657cVNoHvag6eBC3ps+EFE1sa4="
   }
 }
